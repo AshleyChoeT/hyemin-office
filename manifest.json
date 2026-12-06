@@ -1,7 +1,7 @@
 {
-  "name": "혜민 비서실",
-  "short_name": "혜민 비서실",
-  "description": "혜민 님 전용 비밀번호 잠금 비서실",
+  "name": "비서실",
+  "short_name": "비서실",
+  "description": "나만 보는 비밀번호 잠금 비서실",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
